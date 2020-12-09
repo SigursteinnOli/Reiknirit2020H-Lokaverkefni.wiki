@@ -9,6 +9,7 @@ Sort():
 Innbyggða sort() fallið í Python var lang fljótast af öllum hinum föllunum. Það gat raðað 100.000 staka lista á hálfri sekúndu, þetta hefði tekið bubblesort nokkrar mínútur. Sort fallið notar TimSort(Forritarinn sem gerði þetta hét Tim Peters) sem er sérstök blanda af mergesort og insertionsort.
 
 QuickSort:
+Quick sort fallið hjá mér notar tvær lykkjur til þess að raða listanum. Sem gerir flækjustigið O(n^2)
 
 SelectionSort:
 Selection sort fallið hjá mér notar tvær lykkjur til þess að raða listanum. Sem gerir flækjustigið O(n^2)
@@ -18,4 +19,6 @@ Insertion sort fallið hjá mér notar tvær lykkjur til þess að raða listanu
 
 BubbleSort:
 Bubble sort fallið hjá mér notar einig tvær lykkjur til þess að raða listanum. Sem gerir flækjustigið O(n^2)
+
+Eins og sést hér fyrir ofan þá eru allar Algorímurnar með í versta falli O(n^2) flækjustig
 
