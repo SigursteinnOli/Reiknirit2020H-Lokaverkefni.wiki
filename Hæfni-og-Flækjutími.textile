@@ -10,3 +10,12 @@ Innbyggða sort() fallið í Python var lang fljótast af öllum hinum föllunum
 
 QuickSort:
 
+SelectionSort:
+Selection sort fallið hjá mér notar tvær lykkjur til þess að raða listanum. Sem gerir flækjustigið O(n^2)
+
+InsertionSort:
+Insertion sort fallið hjá mér notar tvær lykkjur til þess að raða listanum. Sem gerir flækjustigið O(n^2)
+
+BubbleSort:
+Bubble sort fallið hjá mér notar einig tvær lykkjur til þess að raða listanum. Sem gerir flækjustigið O(n^2)
+
