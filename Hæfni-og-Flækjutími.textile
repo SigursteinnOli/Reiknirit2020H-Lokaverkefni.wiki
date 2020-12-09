@@ -1,7 +1,12 @@
 Röðunar algrími eftir hraða:
-1# Python Sort
+1# Python Sort()
 2# QuickSort
 3# SelectionSort
 4# InsertionSort
 5# BubbleSort
+
+Sort():
+Innbyggða sort() fallið í Python var lang fljótast af öllum hinum föllunum. Það gat raðað 100.000 staka lista á hálfri sekúndu, þetta hefði tekið bubblesort nokkrar mínútur. Sort fallið notar TimSort(Forritarinn sem gerði þetta hét Tim Peters) sem er sérstök blanda af mergesort og insertionsort.
+
+QuickSort:
 
