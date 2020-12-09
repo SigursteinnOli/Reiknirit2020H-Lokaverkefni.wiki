@@ -1,0 +1,1 @@
+Það sem ég hefði vilja bæta við í verkefnið væri fleiri sorting algorím. Ég reyndi við nokkur en gatt ekki 100% fengið þau til þess að virka.
