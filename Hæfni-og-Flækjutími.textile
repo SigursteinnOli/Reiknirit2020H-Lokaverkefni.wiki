@@ -1,0 +1,7 @@
+Röðunar algrími eftir hraða:
+1# Python Sort
+2# QuickSort
+3# SelectionSort
+4# InsertionSort
+5# BubbleSort
+
