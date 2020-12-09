@@ -1,1 +1,2 @@
-Welcome to the Reiknirit2020H-Lokaverkefni wiki!
+Lokaverkefni í Reiknirit áfanganum FORR3RR05DU
+Sigursteinn Óli Þorsteinsson
